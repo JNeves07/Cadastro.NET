@@ -1,5 +1,7 @@
 # Cadastro.NET
 
+> **Evolução do projeto:** as ideias de cadastro, validação e value objects foram levadas para o módulo **Identidade** do [**Nebula**](https://github.com/JNeves07/Nebula), a plataforma acadêmica modular em .NET 10. O Nebula reimplementa o domínio do zero; este repositório permanece como registro do experimento original.
+
 Refatoração de um pequeno projeto de console (cadastro de usuários sem banco de dados) para uma solução **C# / .NET 10** organizada em camadas, com validação de domínio, value objects, abstração de persistência, testes automatizados e integração contínua.
 
 Os arquivos originais foram preservados integralmente em [`docs/original/`](docs/original/) (`Usuario.cs`, `RepositordeUsuario.cs`, `using System;.cs`, além do `.csproj` e da `.sln` antigos).
